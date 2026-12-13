@@ -1,11 +1,7 @@
-👋 My name is **Andrey Volkov** and I'm a software engineer at [Tinkoff Bank](https://tinkoff.ru/). 
+Hi there! I’m **Andrey Volkov**, a Senior Software / Data Engineer.
 
-👨‍💻 I mostly code in **Go, Java/Kotlin and Python**, developing distributed microservices and building consistent infrastructure.
+I’ve spent 7+ years building distributed systems, data pipelines, and ML infrastructure. I focus on making them faster, more reliable, and less expensive to run.
 
-💞️ I love creating really useful things and making awesome products for users.
+At [Semrush](https://www.semrush.com/), I build ClickHouse pipelines and GPU-powered vector search with Go and Python. Previously, I worked on banking microservices, audit systems, and ML infrastructure at Tinkoff Bank.
 
-👀 I'm interested in Machine Learning & Data Science projects.
-
-📫 You can contact me via <a target="_blank" href="https://t.me/VolkovTech">telegram</a> or andrey@volkov.tech.
-
-📄 The resume is available [here](https://volkov.tech/cv_andrey_volkov.pdf).
+[Website](https://volkov.tech/) · [Resume (PDF)](https://volkov.tech/cv_andrey_volkov.pdf) · [LinkedIn](https://www.linkedin.com/in/volkovtech) · [Telegram](https://t.me/VolkovTech) · `andrey@volkov.tech`

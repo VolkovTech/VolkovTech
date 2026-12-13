@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Andrey Volkov</title>
+    <meta name="description" content="Andrey Volkov — Senior Software / Data Engineer at Semrush. Backend services, large-scale data pipelines, and ML infrastructure with Go, Python, and ClickHouse.">
+    <meta name="theme-color" content="#fafafa">
+    <link rel="stylesheet" href="main.css">
+    <link rel="icon" href="favicon.ico?v=5" sizes="16x16 32x32 48x48">
+    <link rel="icon" href="favicon.svg?v=5" type="image/svg+xml">
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-0JVDLS94C4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-0JVDLS94C4');
+    </script>
+</head>
+<body>
+<main>
+    <header>
+        <h1>Andrey Volkov</h1>
+        <p class="role">Senior Software / Data Engineer</p>
+        <p class="print-contact"><a href="mailto:andrey@volkov.tech">andrey@volkov.tech</a> · <a href="https://www.linkedin.com/in/volkovtech">LinkedIn</a> · <a href="https://github.com/VolkovTech">GitHub</a> · <a href="https://volkov.tech">volkov.tech</a></p>
+    </header>
+    <div class="intro">
+        <p>I’ve spent 7+ years building distributed systems, data pipelines, and ML infrastructure. I focus on making them faster, more reliable, and less expensive to run.</p>
+        <p>At Semrush, I build GPU-powered search in Go and Python and run ClickHouse pipelines with Airflow. At Tinkoff Bank, I built Java and Kotlin microservices and worked with Kafka and Kubernetes.</p>
+    </div>
+    <nav aria-label="Contact and more information">
+        <a href="https://t.me/VolkovTech" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="https://github.com/VolkovTech" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/volkovtech" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <button type="button" class="copy-email" data-email="andrey@volkov.tech" aria-live="polite">Copy email</button>
+        <input class="email-fallback" aria-label="Email address — select and copy" value="andrey@volkov.tech" readonly hidden>
+        <a class="resume-link" href="./cv_andrey_volkov.pdf" target="_blank" rel="noopener noreferrer">Resume PDF ↗</a>
+    </nav>
+    <section class="resume" aria-label="Resume details">
+<details class="experience-section">
+<summary>Experience</summary>
+<div class="details-content"><article class="entry"><h3>Semrush</h3><p class="entry-role">Senior Software / Data Engineer</p><p class="entry-meta">Sep 2023 – Present<br>Tbilisi, Georgia</p><ul>
+    <li>Optimized Airflow-orchestrated ClickHouse pipelines for Traffic Analytics across terabytes of clickstream data, reducing runtime and resource usage through ordering keys, indexes, sharding, and CPU/memory tuning.</li>
+    <li>Integrated CPU/GPU inference into data pipelines, running some models within existing ClickHouse resources at no extra infrastructure cost. Presented this approach at the <a href="https://www.meetup.com/clickhouse-london-user-group/events/312314505/" target="_blank" rel="noopener noreferrer">ClickHouse London meetup</a>.</li>
+    <li>Architected and built a ClickHouse-based vector search platform in Go and Python handling hundreds of requests/sec, with online and batch processing, load-aware Triton GPU orchestration, and request/cost monitoring.</li>
+    <li>Reduced vector search infrastructure costs through index tuning and achieved 100% GPU utilization during batch processing.</li>
+    <li>Interviewed 30+ Data Engineer candidates.</li>
+</ul></article>
+<article class="entry"><h3>Tinkoff Bank <span class="entry-team">Infrastructure · AI Center</span></h3><p class="entry-role">Middle Software Engineer</p><p class="entry-meta">Feb 2021 – Aug 2023 (2 years 6 months)<br>Moscow, Russia</p><ul>
+    <li>Increased ML service throughput by refactoring and developing Go applications. Redesigned the data lake and warehouse and built pipelines to deploy ML services to production.</li>
+    <li>Designed and built 5+ distributed banking microservices from scratch. Automated Java and Python builds and deployments to Kubernetes on AWS using GitLab CI/CD and Docker.</li>
+    <li>Designed and built an audit and tracing platform that tracked each step of banking workflows, handled 15–20k requests/sec, and wrote data to ClickHouse in real time.</li>
+    <li>Reduced database size through compression and improved write performance. Tuned memory usage to reduce Kubernetes resource consumption and added integration and performance tests to reduce errors.</li>
+    <li>Conducted 10+ technical interviews and mentored 6 new engineers.</li>
+</ul></article>
+<article class="entry"><h3>Tinkoff Bank <span class="entry-team">BPM</span></h3><p class="entry-role">Junior Software Engineer</p><p class="entry-meta">Feb 2019 – Jan 2021 (1 year 11 months)<br>Moscow, Russia</p><ul>
+    <li>Reduced Kafka message loss from 30% to 0% by optimizing a high-throughput Kafka client.</li>
+    <li>Built a service that automatically classified and handled errors across business applications.</li>
+    <li>Designed and implemented OAuth 2.0 contracts using Keycloak and Spring Security to secure business applications.</li>
+    <li>Built an internal FaaS platform using Fn Project and developed infrastructure microservices that shortened application setup and deployment times.</li>
+    <li>Developed internal Angular applications and a system for monitoring and managing applications. Implemented monitoring and alerts with Micrometer, Grafana, Prometheus, and Slack.</li>
+</ul></article>
+</div>
+</details>
+<details class="education-section">
+<summary>Education</summary>
+<div class="details-content"><article class="entry"><h3>HSE University</h3><p class="entry-role">Bachelor of Business Informatics</p><p class="entry-specialization">Major in Computer Science</p><p class="entry-meta">Sep 2017 – Jun 2021<br>Moscow, Russia</p></article>
+</div>
+</details>
+<details>
+<summary>Professional skills</summary>
+<div class="details-content"><ul>
+    <li>Languages &amp; backend: Go, Python, Java/Kotlin, SQL, FastAPI, Spring, REST, gRPC, distributed systems</li>
+    <li>Data engineering: ClickHouse, PostgreSQL, Redis, Kafka, Airflow, S3, data lakes &amp; warehouses, query optimization</li>
+    <li>ML infrastructure: NVIDIA Triton Inference Server, CPU/GPU inference, vector search, embedding models, PyTorch</li>
+    <li>Cloud &amp; delivery: GCP, Kubernetes, Docker, Terraform, GitLab CI/CD, Linux, AWS</li>
+    <li>Reliability &amp; performance: Prometheus, Grafana, OpenTelemetry, CPU/memory profiling, integration &amp; performance testing</li>
+</ul></div>
+</details>
+<details>
+<summary>Talks</summary>
+<div class="details-content"><ul>
+    <li><a href="https://www.meetup.com/clickhouse-london-user-group/events/312314505/" target="_blank" rel="noopener noreferrer">ML Workflows with ClickHouse</a> — ClickHouse Meetup, London, UK · Feb 10, 2026</li>
+</ul></div>
+</details>
+    </section>
+</main>
+<script src="main.js"></script>
+</body>
+</html>
